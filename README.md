@@ -6,30 +6,30 @@
 
 <!-- Terminal HUD em verde Kaja'mita -->
 <p align="left">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=14&duration=3000&pause=1200&color=76FF03&vCenter=true&width=680&height=30&lines=%3E+%5BSYS%5D+INICIALIZANDO+MODULOS+DE+ENGENHARIA...;%3E+%5BSTACK%5D+JAVA+%C2%B7+PHP+%C2%B7+NODE.JS+%C2%B7+POSTGRESQL+%C2%B7+REACT;%3E+%5BSTATUS%5D+SISTEMAS+OPERACIONAIS+%7C+TEMPO+E+DINHEIRO%2C+AMIGO." alt="Terminal de Engenharia" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=14&duration=3000&pause=1200&color=76FF03&vCenter=true&width=680&height=30&lines=%3E+%5BSYS%5D+INICIALIZANDO+MODULOS+DE+ENGENHARIA...;%3E+%5BSTACK%5D+JAVA+%C2%B7+PHP+%C2%B7+NODE.JS+%C2%B7+POSTGRESQL+%C2%B7+REACT;%3E+%5BSTATUS%5D+SISTEMAS+OPERACIONAIS." alt="Terminal de Engenharia" />
 </p>
 
 <p align="left">
   <img src="https://img.shields.io/badge/SISTEMAS-ALTA_PERFORMANCE-F2B705?style=flat-square&logoColor=141414" alt="Status" />
-  <a href="https://www.linkedin.com/in/williamtorresdev">
+  <a href="[https://www.linkedin.com/in/williamtorresdev](https://www.linkedin.com/in/william-torres-57b715279)">
     <img src="https://img.shields.io/badge/LinkedIn-B83214?style=flat-square&logo=linkedin&logoColor=F2B705" alt="LinkedIn" />
   </a>
-  <a href="mailto:SEU-EMAIL-AQUI">
+  <a href="mailto:t.albuquerquewilliam@gmail.com">
     <img src="https://img.shields.io/badge/Email-262626?style=flat-square&logo=gmail&logoColor=76FF03" alt="Email" />
   </a>
 </p>
 
 > **[SETOR DE ENGENHARIA E SISTEMAS]**  
-> Soluções projetadas para máxima eficiência, arquitetura sólida e resultados reais. *"Tempo é dinheiro, amigo."*
-
+> Soluções projetadas para máxima eficiência, arquitetura sólida e resultados reais.
 <img src="./assets/hazard-bar.svg" width="100%" alt="" />
 
 ### Especificações do Engenheiro
 
-Desenvolvedor Full Stack na **F-SOFT Sistemas** e estudante de **Ciência da Computação**. Projeto e mantenho sistemas corporativos de alta confiabilidade com **Java**, **PHP**, **Node.js** e **PostgreSQL**, integrados a interfaces em **TypeScript** e **React**.
+Desenvolvedor Full Stack na **F-SOFT Sistemas** e estudante de **Ciência da Computação**, focado em construir sistemas corporativos sólidos de ponta a ponta.
 
-- **Diretriz principal:** Entender a engenharia interna de cada sistema para construir soluções mais limpas, rápidas e escaláveis.
-- **Foco técnico:** Arquitetura de software, modelagem de dados e código preparado para crescer com estabilidade.
+- **Operação atual:** Back-end com **Java**, **PHP**, **Node.js** e **PostgreSQL**; interfaces com **TypeScript** e **React**.
+- **Diretriz principal:** Desmontar problemas complexos para entregar código limpo, previsível e escalável.
+- **Foco técnico:** Arquitetura de sistemas, modelagem de banco de dados e performance.
 - **Fora da bancada:** História, mitologia e literatura.
 
 <img src="./assets/hazard-bar.svg" width="100%" alt="" />
