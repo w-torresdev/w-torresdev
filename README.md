@@ -1,6 +1,8 @@
 <!-- ═══════════════ CABEÇALHO — DIVISÃO DE ENGENHARIA ═══════════════ -->
 
-<img src="https://capsule-render.vercel.app/api?type=slice&color=0:141414,55:2B1B12,100:B83214&height=160&text=WILLIAM%20TORRES&fontSize=38&fontColor=F2B705&fontAlignY=42&animation=twinkling&desc=SOFTWARE%20ENGINEERING%20%7C%20JAVA%20%C2%B7%20PHP%20%C2%B7%20NODE.JS%20%C2%B7%20REACT&descSize=13&descAlignY=68&descColor=E6E2D3" width="100%" alt="William Torres" />
+<!-- ═══════════════ CABEÇALHO — DIVISÃO DE SISTEMAS E ENGENHARIA ═══════════════ -->
+
+<img src="./assets/header-banner.svg" width="100%" alt="William Torres — Software Engineering" />
 
 <!-- Terminal HUD em verde Kaja'mita -->
 <p align="left">
