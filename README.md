@@ -25,7 +25,7 @@
 
 ### Especificações do Engenheiro
 
-Desenvolvedor Full Stack na **F-SOFT Sistemas** e estudante de **Ciência da Computação**, focado em construir sistemas corporativos sólidos de ponta a ponta.
+Desenvolvedor Full Stack na **F-SOFT Sistemas** e estudante de **Ciência da Computação** na **UFAPE**, focado em construir sistemas corporativos sólidos de ponta a ponta.
 
 - **Operação atual:** Back-end com **Java**, **PHP**, **Node.js** e **PostgreSQL**; interfaces com **TypeScript** e **React**.
 - **Diretriz principal:** Desmontar problemas complexos para entregar código limpo, previsível e escalável.
