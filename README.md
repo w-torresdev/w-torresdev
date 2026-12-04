@@ -11,7 +11,7 @@
 
 <p align="left">
   <img src="https://img.shields.io/badge/SISTEMAS-ALTA_PERFORMANCE-F2B705?style=flat-square&logoColor=141414" alt="Status" />
-  <a href="[https://www.linkedin.com/in/williamtorresdev](https://www.linkedin.com/in/william-torres-57b715279)">
+  <a href="https://www.linkedin.com/in/william-torres-57b715279">
     <img src="https://img.shields.io/badge/LinkedIn-B83214?style=flat-square&logo=linkedin&logoColor=F2B705" alt="LinkedIn" />
   </a>
   <a href="mailto:t.albuquerquewilliam@gmail.com">
