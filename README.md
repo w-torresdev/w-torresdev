@@ -48,11 +48,8 @@ Desenvolvedor Full Stack na **F-SOFT Sistemas** e estudante de **Ciência da Com
 ### Telemetria do Reator
 
 <p align="left">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=w-torresdev&show_icons=true&hide_border=true&bg_color=141414&title_color=F2B705&text_color=E6E2D3&icon_color=D94E1F&ring_color=76FF03&include_all_commits=true" alt="Estatísticas do GitHub" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=w-torresdev&layout=compact&hide_border=true&bg_color=141414&title_color=F2B705&text_color=E6E2D3" alt="Linguagens mais utilizadas" />
+  <img height="165" src="https://streak-stats.demolab.com?user=w-torresdev&theme=dark&hide_border=true&background=141414&ring=76FF03&fire=B83214&currStreakLabel=F2B705&sideLabels=E6E2D3&dates=E6E2D3" alt="GitHub Streak" />
 </p>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=w-torresdev&bg_color=141414&color=F2B705&line=76FF03&point=B83214&area=true&area_color=2E7D32&hide_border=true&custom_title=Oscilosc%C3%B3pio%20de%20Commits%20(Atividade%20do%20Reator)" width="100%" alt="Gráfico de Atividade" />
 
 <img src="./assets/hazard-bar.svg" width="100%" alt="" />
 
