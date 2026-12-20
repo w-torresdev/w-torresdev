@@ -9,7 +9,7 @@
     <img src="https://img.shields.io/badge/Portf%C3%B3lio-william--torres.vercel.app-D4AF37?style=for-the-badge&labelColor=0D121B&logo=vercel&logoColor=E5AB2D" alt="Portfólio" />
   </a>
   &nbsp;
-  <a href="https://www.linkedin.com/in/william-torres-57b715279">
+  <a href="https://www.linkedin.com/in/williamtorresdev/">
     <img src="https://img.shields.io/badge/LinkedIn-141C29?style=for-the-badge&logo=linkedin&logoColor=E5AB2D" alt="LinkedIn" />
   </a>
   &nbsp;
