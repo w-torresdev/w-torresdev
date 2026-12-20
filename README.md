@@ -4,15 +4,21 @@
   <img src="./assets/banner.svg" alt="William Torres — Dossiê de Engenharia Full Stack" width="100%" />
 </a>
 
-<br/>
+<p align="center">
+  <a href="https://william-torres.vercel.app">
+    <img src="https://img.shields.io/badge/Portf%C3%B3lio-william--torres.vercel.app-D4AF37?style=for-the-badge&labelColor=0D121B&logo=vercel&logoColor=E5AB2D" alt="Portfólio" />
+  </a>
+  &nbsp;
+  <a href="https://www.linkedin.com/in/william-torres-57b715279">
+    <img src="https://img.shields.io/badge/LinkedIn-141C29?style=for-the-badge&logo=linkedin&logoColor=E5AB2D" alt="LinkedIn" />
+  </a>
+  &nbsp;
+  <a href="mailto:t.albuquerquewilliam@gmail.com">
+    <img src="https://img.shields.io/badge/Email-141C29?style=for-the-badge&logo=gmail&logoColor=5C847B" alt="Email" />
+  </a>
+</p>
 
-[![Portfólio](https://img.shields.io/badge/PORTF%C3%93LIO-william--torres.vercel.app-D4AF37?style=for-the-badge&labelColor=0D121B&logo=vercel&logoColor=E5AB2D)](https://william-torres.vercel.app)
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN-william--torres-141C29?style=for-the-badge&logo=linkedin&logoColor=E5AB2D)](https://www.linkedin.com/in/william-torres-57b715279)
-[![Email](https://img.shields.io/badge/EMAIL-t.albuquerquewilliam%40gmail.com-141C29?style=for-the-badge&logo=gmail&logoColor=5C847B)](mailto:t.albuquerquewilliam@gmail.com)
-
-<br/><br/>
-
-<p>
+<p align="center">
   Full Stack na <b>F-SOFT Sistemas</b> · Ciência da Computação na <b>UFAPE</b><br/>
   <sub>ERPs em produção, bancos relacionais, princípios de DDD/SOLID e fluxo assistido por IA com revisão técnica.</sub>
 </p>
@@ -78,5 +84,9 @@
 <div align="center">
 
 ![GitHub Streak](https://streak-stats.demolab.com?user=w-torresdev&theme=dark&hide_border=true&background=0D121B&ring=E5AB2D&fire=D4AF37&currStreakLabel=E5AB2D&currStreakNum=F0ECE3&sideNums=F0ECE3&sideLabels=C5CDD6&dates=8F9EAD)
+
+<p align="center">
+  <sub>Contato direto: <code>t.albuquerquewilliam@gmail.com</code></sub>
+</p>
 
 </div>
