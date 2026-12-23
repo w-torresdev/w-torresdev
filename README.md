@@ -39,7 +39,7 @@
 
 <br/><br/>
 
-<a href="https://github.com/w-torresdev/fika-comunidades">
+<a href="https://fika-comunidades.vercel.app">
   <img src="./assets/fika-card.svg" alt="Fika Comunidades — Plataforma de Clubes de Leitura em Next.js e PostgreSQL" width="100%" />
 </a>
 
