@@ -6,15 +6,15 @@
 
 <p align="center">
   <a href="https://william-torres.vercel.app">
-    <img src="https://img.shields.io/badge/Portf%C3%B3lio-william--torres.vercel.app-D4AF37?style=for-the-badge&labelColor=0D121B&logo=vercel&logoColor=E5AB2D" alt="Portfólio" />
+    <img src="https://img.shields.io/badge/Portf%C3%B3lio-william--torres.vercel.app-22C55E?style=for-the-badge&labelColor=050505&logo=vercel&logoColor=22C55E" alt="Portfólio" />
   </a>
   &nbsp;
   <a href="https://www.linkedin.com/in/williamtorresdev/">
-    <img src="https://img.shields.io/badge/LinkedIn-141C29?style=for-the-badge&logo=linkedin&logoColor=E5AB2D" alt="LinkedIn" />
+    <img src="https://img.shields.io/badge/LinkedIn-0F0F0F?style=for-the-badge&logo=linkedin&logoColor=22C55E" alt="LinkedIn" />
   </a>
   &nbsp;
   <a href="mailto:t.albuquerquewilliam@gmail.com">
-    <img src="https://img.shields.io/badge/Email-141C29?style=for-the-badge&logo=gmail&logoColor=5C847B" alt="Email" />
+    <img src="https://img.shields.io/badge/Email-0F0F0F?style=for-the-badge&logo=gmail&logoColor=22C55E" alt="Email" />
   </a>
 </p>
 
@@ -54,26 +54,26 @@
 <div align="center">
 
 <sub><b>BACK-END & DADOS</b></sub><br/>
-![PHP](https://img.shields.io/badge/PHP-0D121B?style=flat-square&logo=php&logoColor=E5AB2D)
-![Laravel](https://img.shields.io/badge/Laravel-0D121B?style=flat-square&logo=laravel&logoColor=E5AB2D)
-![Java](https://img.shields.io/badge/Java-0D121B?style=flat-square&logo=openjdk&logoColor=E5AB2D)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-0D121B?style=flat-square&logo=springboot&logoColor=5C847B)
-![Node.js](https://img.shields.io/badge/Node.js-0D121B?style=flat-square&logo=nodedotjs&logoColor=5C847B)
-![Python](https://img.shields.io/badge/Python-0D121B?style=flat-square&logo=python&logoColor=E5AB2D)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-141C29?style=flat-square&logo=postgresql&logoColor=E5AB2D)
-![MySQL](https://img.shields.io/badge/MySQL-141C29?style=flat-square&logo=mysql&logoColor=5C847B)
+![PHP](https://img.shields.io/badge/PHP-0F0F0F?style=flat-square&logo=php&logoColor=22C55E)
+![Laravel](https://img.shields.io/badge/Laravel-0F0F0F?style=flat-square&logo=laravel&logoColor=22C55E)
+![Java](https://img.shields.io/badge/Java-0F0F0F?style=flat-square&logo=openjdk&logoColor=22C55E)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-0F0F0F?style=flat-square&logo=springboot&logoColor=22C55E)
+![Node.js](https://img.shields.io/badge/Node.js-0F0F0F?style=flat-square&logo=nodedotjs&logoColor=22C55E)
+![Python](https://img.shields.io/badge/Python-0F0F0F?style=flat-square&logo=python&logoColor=22C55E)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-050505?style=flat-square&logo=postgresql&logoColor=22C55E)
+![MySQL](https://img.shields.io/badge/MySQL-050505?style=flat-square&logo=mysql&logoColor=22C55E)
 
 <br/>
 
 <sub><b>FRONT-END & FERRAMENTAS</b></sub><br/>
-![TypeScript](https://img.shields.io/badge/TypeScript-0D121B?style=flat-square&logo=typescript&logoColor=E5AB2D)
-![JavaScript](https://img.shields.io/badge/JavaScript-0D121B?style=flat-square&logo=javascript&logoColor=E5AB2D)
-![React](https://img.shields.io/badge/React-0D121B?style=flat-square&logo=react&logoColor=5C847B)
-![Next.js](https://img.shields.io/badge/Next.js-0D121B?style=flat-square&logo=nextdotjs&logoColor=F0ECE3)
-![Git](https://img.shields.io/badge/Git-141C29?style=flat-square&logo=git&logoColor=D4AF37)
-![GitHub](https://img.shields.io/badge/GitHub-141C29?style=flat-square&logo=github&logoColor=F0ECE3)
-![GitLab](https://img.shields.io/badge/GitLab-141C29?style=flat-square&logo=gitlab&logoColor=D4AF37)
-![Docker](https://img.shields.io/badge/Docker-141C29?style=flat-square&logo=docker&logoColor=5C847B)
+![TypeScript](https://img.shields.io/badge/TypeScript-0F0F0F?style=flat-square&logo=typescript&logoColor=22C55E)
+![JavaScript](https://img.shields.io/badge/JavaScript-0F0F0F?style=flat-square&logo=javascript&logoColor=22C55E)
+![React](https://img.shields.io/badge/React-0F0F0F?style=flat-square&logo=react&logoColor=22C55E)
+![Next.js](https://img.shields.io/badge/Next.js-0F0F0F?style=flat-square&logo=nextdotjs&logoColor=D4D4D4)
+![Git](https://img.shields.io/badge/Git-050505?style=flat-square&logo=git&logoColor=22C55E)
+![GitHub](https://img.shields.io/badge/GitHub-050505?style=flat-square&logo=github&logoColor=D4D4D4)
+![GitLab](https://img.shields.io/badge/GitLab-050505?style=flat-square&logo=gitlab&logoColor=22C55E)
+![Docker](https://img.shields.io/badge/Docker-050505?style=flat-square&logo=docker&logoColor=22C55E)
 
 </div>
 
@@ -83,7 +83,7 @@
 
 <div align="center">
 
-![GitHub Streak](https://streak-stats.demolab.com?user=w-torresdev&theme=dark&hide_border=true&background=0D121B&ring=E5AB2D&fire=D4AF37&currStreakLabel=E5AB2D&currStreakNum=F0ECE3&sideNums=F0ECE3&sideLabels=C5CDD6&dates=8F9EAD)
+![GitHub Streak](https://streak-stats.demolab.com?user=w-torresdev&theme=dark&hide_border=false&border=242424&background=050505&ring=22C55E&fire=22C55E&currStreakLabel=22C55E&currStreakNum=D4D4D4&sideNums=D4D4D4&sideLabels=8A8A8A&dates=5C5C5C)
 
 <p align="center">
   <sub>Contato direto: <code>t.albuquerquewilliam@gmail.com</code></sub>
